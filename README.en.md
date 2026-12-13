@@ -8,9 +8,9 @@ The interface is in Russian. This experimental build supports one conversation p
 
 ## Try it
 
-- **Android 8 or later** — [test APK](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/Iskra-0.2.apk) and [checksums](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/SHA256SUMS). Use an up-to-date Android System WebView.
+- **Android 8 or later** — [test APK](https://raw.githubusercontent.com/Anatoliy031/iskra-mesh/8fba463d95704bce83de2c4bd2fbfca7125f1db6/v0.2/Iskra-0.2.apk) and [checksums](https://raw.githubusercontent.com/Anatoliy031/iskra-mesh/8fba463d95704bce83de2c4bd2fbfca7125f1db6/v0.2/SHA256SUMS). Use an up-to-date Android System WebView.
 - **iPhone** — the [iOS 16+ project](ios/) needs a Mac, Xcode 15 or later and Apple signing. Open the full checkout and select your team in Signing & Capabilities. No signed iOS build is available.
-- **Web** — serve the contents of `web/` on a trusted, isolated HTTPS origin. Open the app online once and test offline launch before pairing. Safari supports sound and QR transfers with the app in the foreground. You can also try the [single HTML file](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/Iskra.html) in a browser with local storage enabled.
+- **Web** — serve the contents of `web/` on a trusted, isolated HTTPS origin. Open the app online once and test offline launch before pairing. Safari supports sound and QR transfers with the app in the foreground. You can also try the [single HTML file inside the ZIP](https://github.com/Anatoliy031/iskra-mesh/archive/8fba463d95704bce83de2c4bd2fbfca7125f1db6.zip) in a browser with local storage enabled.
 
 1. Choose **Создать пару** on one phone and **Подключиться по коду** on the other. Scan the pairing code in private. Anyone with this secret can read and forge messages.
 2. Enable nearby discovery on both devices. For a third relay phone, choose **Сеть** and enable **Перенос чужой почты**. Never share the pairing code with a relay.
@@ -31,3 +31,9 @@ python3 ios/tests/background.py
 The relay service was tested over local TCP with two simulated endpoints on a single locked Android 13 emulator. Its WebView 101 renderer crashed during UI testing. The UI was tested separately in Chromium. Physical radio tests and a signed iPhone build are still pending.
 
 The [Russian manual](GUIDE.ru.md) covers build requirements, test methods and dependency licenses. To share test results, open a [field report](https://github.com/Anatoliy031/iskra-mesh/issues/new?template=field-test.md) with the OS version, transport, screen state and outcome. Leave out personal messages, secret codes and identifying details.
+
+## Rights and authenticity
+
+© 2026 [Anatoliy031](https://github.com/Anatoliy031). All rights reserved in protected original contributions. Personal, non-commercial builds, installs and tests are permitted. See [terms of use](LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+[Download the test package](https://github.com/Anatoliy031/iskra-mesh/archive/8fba463d95704bce83de2c4bd2fbfca7125f1db6.zip) · [Verify the signed checksums](https://github.com/Anatoliy031/iskra-mesh/tree/8fba463d95704bce83de2c4bd2fbfca7125f1db6)

@@ -19,11 +19,13 @@
 
 ## С чего начать
 
+[Скачать весь комплект 0.2 (ZIP)](https://github.com/Anatoliy031/iskra-mesh/archive/8fba463d95704bce83de2c4bd2fbfca7125f1db6.zip) · [Проверить подпись файлов](https://github.com/Anatoliy031/iskra-mesh/tree/8fba463d95704bce83de2c4bd2fbfca7125f1db6) · [Права и условия использования](LICENSE.md)
+
 | Устройство | Как попробовать |
 |---|---|
-| Android 8+ | [Скачать тестовый APK](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/Iskra-0.2.apk). Нужен современный Android System WebView. [Контрольные суммы](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/SHA256SUMS). |
+| Android 8+ | [Скачать тестовый APK](https://raw.githubusercontent.com/Anatoliy031/iskra-mesh/8fba463d95704bce83de2c4bd2fbfca7125f1db6/v0.2/Iskra-0.2.apk). Нужен современный Android System WebView. [Контрольные суммы](https://raw.githubusercontent.com/Anatoliy031/iskra-mesh/8fba463d95704bce83de2c4bd2fbfca7125f1db6/v0.2/SHA256SUMS). |
 | iPhone с iOS 16+ | В репозитории есть [проект Xcode и инструкция](ios/README.md). Для сборки нужны Mac и подпись Apple. Готовой версии в App Store или TestFlight пока нет. |
-| Браузер | Запустите [веб-версию](web/) на доверенном HTTPS-сервере. В Safari доступны звук и QR-коды при открытом окне. Для проверки на компьютере подойдёт [автономный HTML](https://github.com/Anatoliy031/iskra-mesh/releases/download/v0.2/Iskra.html). |
+| Браузер | Запустите [веб-версию](web/) на доверенном HTTPS-сервере. В Safari доступны звук и QR-коды при открытом окне. Для проверки на компьютере подойдёт [файл Iskra.html из ZIP](https://github.com/Anatoliy031/iskra-mesh/archive/8fba463d95704bce83de2c4bd2fbfca7125f1db6.zip). |
 
 ### Проверка на одном телефоне
 
@@ -58,4 +60,8 @@ node --test --test-isolation=none tests/*.test.js
 
 [Сообщить о результате полевого теста](https://github.com/Anatoliy031/iskra-mesh/issues/new?template=field-test.md). Укажите версии ОС, канал связи и состояние экрана на каждом устройстве. Не прикладывайте QR-коды, ключи или личную переписку.
 
-[Сторонние компоненты и их лицензии](GUIDE.ru.md#сторонние-компоненты)
+## Права на проект
+
+© 2026 [Anatoliy031](https://github.com/Anatoliy031). Все права на охраняемые оригинальные материалы сохранены. Можно собирать, устанавливать и проверять программу в личных некоммерческих целях. Чтобы рассказать об «Искре», поделитесь [ссылкой на официальный проект](https://github.com/Anatoliy031/iskra-mesh).
+
+[Условия использования](LICENSE.md) · [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md) · [Сведения о выпуске](RELEASE.ru.md)
