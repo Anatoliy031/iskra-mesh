@@ -1,0 +1,6 @@
+*.apk binary
+*.pdf binary
+*.sig binary
+*.html -text
+SHA256SUMS -text
+SOURCE-SHA256SUMS -text

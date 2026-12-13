@@ -1,0 +1,10 @@
+Iskra Mesh 0.2
+Repository https://github.com/Anatoliy031/iskra-mesh
+GitHub account Anatoliy031
+Source tag v0.2
+Source commit fe137f324d27c596aeb7a941ea297fa44906224e
+Source Git tree 7997c6ed372e65edaef3c9d624c3d1139cfe6fef
+Source commit UTC 2026-12-13T15:59:37Z
+APK certificate SHA-256 d5ea6d8437a25d16fc31413a8df9367cfecd7bc49cca542d21aaef452524af87
+Source manifest contains the 102 tracked files of v0.2.
+Copyright notice and third-party credits are supplied separately.
