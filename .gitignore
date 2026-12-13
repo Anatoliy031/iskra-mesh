@@ -1,0 +1,44 @@
+# Build outputs
+/dist/
+build/
+DerivedData/
+*.apk
+*.aab
+*.ipa
+*.idsig
+*.xcarchive
+*.xcuserstate
+xcuserdata/
+*.class
+*.dex
+*.o
+*.log
+
+# Local settings and signing materials
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.keystore
+*.jks
+*.pem
+*.p8
+*.key
+*.cer
+*.pfx
+*.der
+*.csr
+**/local.properties
+**/keystore.properties
+**/secrets.properties
+
+# Local tools
+*.swp
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/

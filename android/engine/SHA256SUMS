@@ -1,0 +1,4 @@
+24a5db5b4d419dddd56d5404cabc7587e0bca908858b5b2ba3c81bcc2af55a4f  lib/arm64-v8a/libiskrajs.so
+aa1e2f5838b5d9984d9925817163870187ffb11dc056d68180d2e6171bf5aedd  lib/armeabi-v7a/libiskrajs.so
+c0b77e03b9444c9cd2251dbf4d8fbc3724b7030e222213431e26d3592d50c74b  lib/x86/libiskrajs.so
+e3a24613f10413cd7d1e2a29fd7ebe4458a27f22d117482934f19ef32d2bbe77  lib/x86_64/libiskrajs.so

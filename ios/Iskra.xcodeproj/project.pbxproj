@@ -1,0 +1,238 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        AB0000000000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000001 /* App.swift */; };
+        AB000000000000000000000B /* CourierStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC000000000000000000000B /* CourierStore.swift */; };
+        AB000000000000000000000A /* Courier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC000000000000000000000A /* Courier.swift */; };
+        AB000000000000000000000C /* ProtocolVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC000000000000000000000C /* ProtocolVM.swift */; };
+        AB0000000000000000000002 /* BleLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000002 /* BleLink.swift */; };
+        AB0000000000000000000003 /* AudioLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000003 /* AudioLink.swift */; };
+        AB0000000000000000000009 /* LanLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000009 /* LanLink.swift */; };
+        AB0000000000000000000004 /* QRScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000004 /* QRScanner.swift */; };
+        AB0000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000005 /* Assets.xcassets */; };
+        AB0000000000000000000006 /* web in Resources */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000006 /* web */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        AC0000000000000000000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+        AC000000000000000000000B /* CourierStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourierStore.swift; sourceTree = "<group>"; };
+        AC000000000000000000000A /* Courier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Courier.swift; sourceTree = "<group>"; };
+        AC000000000000000000000C /* ProtocolVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolVM.swift; sourceTree = "<group>"; };
+        AC0000000000000000000002 /* BleLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleLink.swift; sourceTree = "<group>"; };
+        AC0000000000000000000003 /* AudioLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioLink.swift; sourceTree = "<group>"; };
+        AC0000000000000000000009 /* LanLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanLink.swift; sourceTree = "<group>"; };
+        AC0000000000000000000004 /* QRScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScanner.swift; sourceTree = "<group>"; };
+        AC0000000000000000000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        AC0000000000000000000006 /* web */ = {isa = PBXFileReference; lastKnownFileType = folder; name = web; path = ../web; sourceTree = SOURCE_ROOT; };
+        AC0000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        AC0000000000000000000008 /* Iskra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Iskra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        AD0000000000000000000001 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        AE0000000000000000000001 = {
+            isa = PBXGroup;
+            children = (
+                AE0000000000000000000002 /* Iskra */,
+                AC0000000000000000000006 /* web */,
+                AE0000000000000000000003 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        AE0000000000000000000002 /* Iskra */ = {
+            isa = PBXGroup;
+            children = (
+                AC0000000000000000000001 /* App.swift */,
+                AC000000000000000000000B /* CourierStore.swift */,
+                AC000000000000000000000A /* Courier.swift */,
+                AC000000000000000000000C /* ProtocolVM.swift */,
+                AC0000000000000000000002 /* BleLink.swift */,
+                AC0000000000000000000003 /* AudioLink.swift */,
+                AC0000000000000000000009 /* LanLink.swift */,
+                AC0000000000000000000004 /* QRScanner.swift */,
+                AC0000000000000000000005 /* Assets.xcassets */,
+                AC0000000000000000000007 /* Info.plist */,
+            );
+            path = Iskra;
+            sourceTree = "<group>";
+        };
+        AE0000000000000000000003 /* Products */ = {
+            isa = PBXGroup;
+            children = (AC0000000000000000000008 /* Iskra.app */,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        AF0000000000000000000001 /* Iskra */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000002;
+            buildPhases = (
+                AD0000000000000000000002 /* Sources */,
+                AD0000000000000000000001 /* Frameworks */,
+                AD0000000000000000000003 /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = Iskra;
+            productName = Iskra;
+            productReference = AC0000000000000000000008 /* Iskra.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A20000000000000000000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = YES;
+                LastSwiftUpdateCheck = 1500;
+                LastUpgradeCheck = 1500;
+                TargetAttributes = {
+                    AF0000000000000000000001 = {
+                        SystemCapabilities = {
+                            com.apple.BackgroundModes = { enabled = 1; };
+                        };
+                    };
+                };
+            };
+            buildConfigurationList = A10000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = ru;
+            hasScannedForEncodings = 0;
+            knownRegions = (ru, Base,);
+            mainGroup = AE0000000000000000000001;
+            productRefGroup = AE0000000000000000000003 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (AF0000000000000000000001 /* Iskra */,);
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        AD0000000000000000000003 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                AB0000000000000000000005 /* Assets.xcassets in Resources */,
+                AB0000000000000000000006 /* web in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        AD0000000000000000000002 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                AB0000000000000000000001 /* App.swift in Sources */,
+                AB000000000000000000000B /* CourierStore.swift in Sources */,
+                AB000000000000000000000A /* Courier.swift in Sources */,
+                AB000000000000000000000C /* ProtocolVM.swift in Sources */,
+                AB0000000000000000000002 /* BleLink.swift in Sources */,
+                AB0000000000000000000003 /* AudioLink.swift in Sources */,
+                AB0000000000000000000009 /* LanLink.swift in Sources */,
+                AB0000000000000000000004 /* QRScanner.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A00000000000000000000001 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_TESTABILITY = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        A00000000000000000000002 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                SWIFT_VERSION = 5.0;
+                VALIDATE_PRODUCT = YES;
+            };
+            name = Release;
+        };
+        A00000000000000000000003 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Iskra/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = org.iskra.direct;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        A00000000000000000000004 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Iskra/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = org.iskra.direct;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A10000000000000000000001 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A00000000000000000000001 /* Debug */,
+                A00000000000000000000002 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A10000000000000000000002 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A00000000000000000000003 /* Debug */,
+                A00000000000000000000004 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A20000000000000000000001 /* Project object */;
+}

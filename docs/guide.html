@@ -1,0 +1,69 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>ИСКРА · Фоновая доставка</title>
+<style>
+@page{size:A4;margin:0}
+@font-face{font-family:M;src:url(../web/vendor/latin.woff2);font-weight:200 800}
+@font-face{font-family:M;src:url(../web/vendor/cyrillic.woff2);font-weight:200 800;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+*{box-sizing:border-box}
+body{margin:0;color:#131e30;font:550 11.3pt/1.45 M,sans-serif}
+article{width:210mm;height:297mm;padding:15mm 16mm 13mm;position:relative;break-after:page}
+article:last-of-type{break-after:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header{margin-bottom:9mm}
+header b{font-size:19pt;letter-spacing:-.05em;display:flex;align-items:center;gap:8px;font-weight:800}
+header svg{height:34px;width:34px}
+header span,footer{font-size:10pt;color:#53617a;font-weight:650}
+h1,h2,h3,p{margin:0}
+h1{font-size:32pt;font-weight:800;letter-spacing:-.05em;line-height:1.04;margin-bottom:5mm}
+h2{font-size:14pt;letter-spacing:-.035em;margin:0 0 1.2mm}
+p{margin:0 0 4.5mm;color:#33435b}
+.lead{font-size:12.3pt;line-height:1.4;margin-bottom:6mm}
+.phone{width:55mm;border-radius:4mm}
+.body{width:115mm}
+section{padding:5mm 6mm;background:#fef0e9;border-radius:4mm;margin-top:5mm}
+section p,.body p:last-child{margin:0}
+footer{position:absolute;bottom:11mm;left:16mm;right:16mm;border-top:1px solid #e1e6eb;padding-top:3mm}
+.trip{background:#121c2c;color:white;padding:6mm;border-radius:4mm;margin:5mm 0 7mm}
+.trip b{color:#ff906c;font-size:13pt}.trip span{font-size:10pt}
+.trip .row{align-items:flex-start}
+.trip svg{margin:1mm 0}
+.trip div>div{display:grid;gap:1mm}
+.note{font-size:10.4pt}
+article:last-of-type{font-size:10.8pt;line-height:1.35}article:last-of-type p{margin-bottom:3.3mm}article:last-of-type section p{margin-bottom:0}.trip{padding:4mm 6mm;margin:4mm 0 5mm}</style></head>
+<body>
+<article>
+<header><b><svg viewBox="0 0 40 40"><path d="M20 3v7m0 20v7M3 20h7m20 0h7M8 8l5 5m14 14 5 5M8 32l5-5m14-14 5-5" stroke="#fd643a" stroke-linecap="round" stroke-width="4"/><circle cx="20" cy="20" r="4" fill="#192131"/></svg>ИСКРА</b><span>Быстрый старт · 0.2</span></header>
+<h1>Как получать сообщения<br>с выключенным экраном</h1>
+<p class="lead">Один раз настройте каждый телефон. После отправки «Искра» сама ищет другие устройства и передаёт зашифрованные пакеты. Интернет, SIM-карта и аккаунт не нужны.</p>
+<div class="row"><div class="body">
+<h2>1. Установите «Искру»</h2>
+<p>На Android 8 и новее обновите Android System WebView и откройте APK. Версию 0.1 можно обновить без удаления. Для iPhone нужны Mac, Xcode и подпись Apple.</p>
+<h2>2. Свяжите два телефона</h2>
+<p>При первой установке на одном телефоне нажмите «Создать пару». На втором выберите «Подключиться по коду». Считайте QR-код и сверьте номер пары. Держите код в секрете.</p>
+<h2>3. Разрешите поиск</h2>
+<p>Включите Bluetooth. Разрешите доступ к ближайшим устройствам и локальной сети. На Android разрешите уведомления, чтобы видеть состояние службы. На Android 8–11 может понадобиться геолокация.</p>
+<h2>4. Откройте «Сеть»</h2>
+<p>Включите поиск и «Фоновую доставку». Если кнопка подписана «Остановить поиск», он уже работает. На Android проверьте надпись «Служба активна». Переключатель «Не гасить экран» можно оставить выключенным.</p>
+</div><img class="phone" alt="Раздел Сеть на Android" src="home.png"></div>
+<section><h2>Проверьте при заблокированном экране</h2><p>Заблокируйте телефон получателя. На втором напишите текст и нажмите стрелку. Оставьте аппараты рядом. Статус «Доставлено» появится, когда вернётся квитанция. Это подтверждает получение всех частей сообщения. Прочтение текста не проверяется.</p></section>
+<footer><span>Для работы в фоне нужно приложение на каждом телефоне</span><span>1 / 2</span></footer>
+</article>
+<article>
+<header><b>ИСКРА</b><span>Фоновая доставка · 0.2</span></header>
+<h1>Если чат закрыт</h1>
+<p class="lead">Для отправки и возврата квитанции нужны встречи с другими участниками сети. Между встречами телефон хранит пакеты в очереди до семи дней.</p>
+<div class="trip">
+<div class="row"><div><b>Отправитель</b><span>Создаёт текст</span></div><div><b>Устройство 1</b><span>Сохраняет пакет</span></div><div><b>Устройство 2</b><span>Передаёт копию</span></div><div><b>Адресат</b><span>Получает текст</span></div></div>
+<svg viewBox="0 0 620 39" width="100%"><path d="M12 24Q91 -9 180 24Q258 -9 354 24Q436 -9 520 24H610" fill="none" stroke="#fff" stroke-dasharray="4 5" stroke-width="2"/><g fill="#72e4c6"><circle r="7" cx="12" cy="24"/><circle r="7" cx="180" cy="24"/><circle r="7" cx="354" cy="24"/><circle r="7" cx="520" cy="24"/></g></svg>
+<div class="row"><span>← Подтверждение доставки</span><span>Зашифрованный пакет →</span></div></div>
+<h2>Android · Bluetooth и общая сеть Wi-Fi</h2>
+<p>Можно свернуть приложение, заблокировать экран или смахнуть карточку из недавних. Служба продолжит поиск, пока Android это разрешает. Для Wi-Fi нужна общая сеть с доступом между устройствами.</p>
+<p>После перезагрузки разблокируйте телефон. Если служба не запустилась, откройте «Искру» и проверьте ограничения расхода батареи. После принудительной остановки нужен ручной запуск. Если нажали «Остановить» в уведомлении, включите поиск в разделе «Сеть».</p>
+<h2>iPhone · Bluetooth по событиям системы</h2>
+<p>Сверните приложение или заблокируйте экран. Если вы смахнули карточку «Искры» или перезагрузили iPhone, откройте приложение снова. iOS определяет, когда разрешить поиск и обмен. Возможны задержки.</p>
+<h2>Как включить посредника</h2>
+<p>На третьем аппарате в разделе «Сеть» разрешите «Перенос чужой почты». Проверьте поиск и фоновую доставку. Пара не нужна. Поднесите посредника к отправителю, затем к получателю. Для возврата квитанции верните его к отправителю.</p>
+<h2>Что требует открытого приложения</h2>
+<p>Звук, камера, веб-версия и локальная сеть на iPhone требуют открытого окна. NFC-метки, коды и файлы передаются вручную.</p>
+<section class="note"><h2>Границы связи</h2><p>Служба проверена на эмуляторе Android 13. Системный WebView 101 на нём аварийно закрывал чат. На физических телефонах обмен ещё не проверен. Не полагайтесь на «Искру» в экстренной ситуации.</p></section>
+<footer><span>Посредники видят время обмена и размеры пакетов</span><span>2 / 2</span></footer>
+</article></body></html>

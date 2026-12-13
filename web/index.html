@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c121c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data: blob:; media-src 'self' blob:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Искра · Автономная связь</title>
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><p>Загрузка «Искры»… Если экран не меняется, обновите браузер или Android System WebView.</p></div>
+<div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true"></section></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="image" accept="image/*" hidden>
+<input type="file" id="wave" accept="audio/wav,.wav" hidden>
+<script src="vendor/nacl.js"></script>
+<script src="vendor/qr.js"></script>
+<script src="vendor/jsqr.js"></script>
+<script src="fec.js"></script>
+<script src="modem.js"></script>
+<script src="protocol.js"></script>
+<script src="sound.js"></script>
+<script src="mesh.js"></script>
+<script src="browserble.js"></script>
+<script src="handoff.js"></script>
+<script src="ui.js"></script>
+</body></html>

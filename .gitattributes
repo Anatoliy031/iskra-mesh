@@ -1,0 +1,10 @@
+* text=auto
+*.sh text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.png binary
+*.woff2 binary
+*.so binary
+*.xz binary
